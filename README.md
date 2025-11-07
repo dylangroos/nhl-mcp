@@ -2,6 +2,10 @@
 
 A TypeScript implementation of the NHL API using the Model-Context Protocol pattern. This MCP server provides access to NHL data including teams, players, standings, schedules, and statistics.
 
+<a href="https://glama.ai/mcp/servers/@dylangroos/nhl-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@dylangroos/nhl-mcp/badge" alt="NHL Server MCP server" />
+</a>
+
 ## Overview
 
 This library provides a clean interface to the NHL's official APIs using the Model-Context Protocol (MCP). It allows you to fetch data from the NHL's APIs and provides it in a structured, easy-to-use format through MCP tools.
